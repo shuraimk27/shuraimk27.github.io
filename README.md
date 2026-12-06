@@ -4,7 +4,7 @@ A playable HTML5 port of the Week 4 capstone build, so the game can be shown wit
 Unity. Same three level maps, same rules: three lives, coins, patrol and chase enemies, shield /
 magnet / feather power-ups, checkpoints, flag finish, local best score.
 
-**Play:** https://shuraimk27.github.io/skybound-demo/
+**Play:** https://shuraimk27.github.io/
 
 The Unity project and the full release pack live in
 [skybound-capstone](https://github.com/shuraimk27/skybound-capstone).
