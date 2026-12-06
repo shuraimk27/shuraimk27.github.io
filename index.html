@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#0b111e" />
+  <title>Skybound — play in your browser</title>
+  <meta name="description" content="Skybound: a three-level 2D platformer demo. Play in the browser with touch or keyboard — no install." />
+  <link rel="stylesheet" href="css/game.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="top">
+      <span class="brand">SKYBOUND</span>
+      <span class="tag">final capstone  •  browser demo</span>
+    </header>
+    <div class="rotate">
+      <h1>SKYBOUND</h1>
+      <p>Rotate your phone to landscape, then tap <strong>PLAY</strong>.</p>
+    </div>
+    <main class="stage">
+      <canvas id="game" width="960" height="540" aria-label="Skybound game — use the arrow keys and space, or the touch controls" tabindex="0"></canvas>
+    </main>
+    <p class="hint">
+      Move with A/D or the arrow keys, or drag the left side of the screen. Jump with Space, or tap the right side.
+      Pause with Esc. Mute with M. Rotate a phone to landscape for the bigger view.
+    </p>
+  </div>
+  <script src="js/levels.js"></script>
+  <script src="js/game.js"></script>
+</body>
+</html>
